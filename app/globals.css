@@ -1,0 +1,90 @@
+@import "tailwindcss";
+
+:root {
+  --bg: #07111f;
+  --surface: rgba(8, 20, 38, 0.84);
+  --line: rgba(148, 163, 184, 0.18);
+  --text: #e5eefb;
+  --text-muted: #9fb0c8;
+  --mint: #63f2d5;
+  --cyan: #42c5ff;
+  --amber: #ffbf6d;
+  --rose: #ff6d84;
+  --lime: #8eff96;
+}
+
+@theme inline {
+  --font-sans: var(--font-body);
+  --font-mono: var(--font-mono);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at top left, rgba(66, 197, 255, 0.16), transparent 26%),
+    radial-gradient(circle at 85% 10%, rgba(99, 242, 213, 0.12), transparent 22%),
+    linear-gradient(180deg, #07111f 0%, #091524 44%, #050d17 100%);
+  color: var(--text);
+  font-family: var(--font-body), sans-serif;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+}
+
+::selection {
+  background: rgba(99, 242, 213, 0.22);
+  color: #f8fbff;
+}
+
+.font-heading {
+  font-family: var(--font-heading), sans-serif;
+}
+
+.glass-panel {
+  background: linear-gradient(180deg, rgba(12, 27, 46, 0.9), rgba(7, 17, 31, 0.88));
+  border: 1px solid var(--line);
+  box-shadow:
+    0 24px 70px rgba(0, 0, 0, 0.28),
+    inset 0 1px 0 rgba(255, 255, 255, 0.05);
+}
+
+.surface-panel {
+  background: var(--surface);
+  border: 1px solid rgba(148, 163, 184, 0.12);
+}
+
+.hero-grid {
+  background-image:
+    linear-gradient(rgba(148, 163, 184, 0.06) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(148, 163, 184, 0.06) 1px, transparent 1px);
+  background-position: center;
+  background-size: 42px 42px;
+}
+
+.section-label {
+  color: var(--mint);
+  font-family: var(--font-mono), monospace;
+  font-size: 0.72rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+
+.score-bar {
+  background: linear-gradient(90deg, rgba(99, 242, 213, 0.25), rgba(66, 197, 255, 0.18));
+}
